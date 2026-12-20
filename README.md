@@ -49,6 +49,7 @@ Long-form practical guides maintained in this repo ([browse all](guides/index.md
 
 ## Context Windows & Compression
 
+- [LAST7](https://github.com/vasabiiagent/last7) - Local-first CLI that reduces large tool outputs from supported Claude Code workflows while retaining the original output for recovery.
 - [LLMLingua](https://github.com/microsoft/LLMLingua) - Prompt compression research and tooling from Microsoft; compresses prompts up to 20x with minimal performance loss.
 - [Prompt caching (Claude docs)](https://docs.claude.com/en/docs/build-with-claude/prompt-caching) - Reference implementation of reusing a prefix of context across calls instead of re-sending it, one of the cheapest wins in context engineering.
 
